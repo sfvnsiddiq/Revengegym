@@ -42,7 +42,7 @@ export function getWeeklyCompletion(workouts: WorkoutSession[]): number {
   const today = new Date();
   const startOfWeek = subDays(today, today.getDay() === 0 ? 6 : today.getDay() - 1);
 
-  const trainingDays = ['push', 'pull', 'legs', 'push', 'legs'];
+  const trainingDays = ['push', 'pull', 'legs', 'push', 'pull', 'legs'];
   const weekWorkouts = workouts.filter((w) => {
     const d = parseISO(w.date);
     return d >= startOfWeek && d <= today && w.workoutType !== 'rest';

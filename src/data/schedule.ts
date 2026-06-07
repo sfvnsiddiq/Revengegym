@@ -5,8 +5,8 @@ export const WEEKLY_SCHEDULE: WeeklySchedule[] = [
   { day: 2, dayName: 'Tuesday', workoutType: 'pull', label: 'Pull' },
   { day: 3, dayName: 'Wednesday', workoutType: 'legs', label: 'Legs' },
   { day: 4, dayName: 'Thursday', workoutType: 'push', label: 'Push' },
-  { day: 5, dayName: 'Friday', workoutType: 'legs', label: 'Legs' },
-  { day: 6, dayName: 'Saturday', workoutType: 'rest', label: 'Rest' },
+  { day: 5, dayName: 'Friday', workoutType: 'pull', label: 'Pull' },
+  { day: 6, dayName: 'Saturday', workoutType: 'legs', label: 'Legs' },
   { day: 0, dayName: 'Sunday', workoutType: 'rest', label: 'Rest' },
 ];
 

@@ -104,8 +104,8 @@ export function HomePage() {
               { type: 'pull', label: 'Pu' },
               { type: 'legs', label: 'L' },
               { type: 'push', label: 'P' },
+              { type: 'pull', label: 'Pu' },
               { type: 'legs', label: 'L' },
-              { type: 'rest', label: 'R' },
               { type: 'rest', label: 'R' },
             ][i];
             const isToday = new Date().getDay() === (i === 6 ? 0 : i + 1);
